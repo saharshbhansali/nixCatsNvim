@@ -182,7 +182,7 @@
           snacks-nvim
           nvim-treesitter-textobjects
           nvim-treesitter-context
-          nvim-treesitter-pairs
+          # nvim-treesitter-pairs
           nvim-treesitter-endwise
           nvim-treesitter
           nvim-treesitter.withAllGrammars
