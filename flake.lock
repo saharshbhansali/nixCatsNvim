@@ -2,26 +2,26 @@
   "nodes": {
     "nixCats": {
       "locked": {
-        "lastModified": 1787720571,
-        "narHash": "sha256-jvoTU61m2p2knJMIvDwWqkhf5CrmKCkiCO0KR3GIryw=",
-        "owner": "BirdeeHub",
+        "lastModified": 1797686201,
+        "narHash": "sha256-LFb8lqqK7F2U+9u93rhaqJcaHqgDOJrSeAvdtSsTFTY=",
+        "owner": "saharshbhansali",
         "repo": "nixCats-nvim",
-        "rev": "8fcebab53bfe800b963e8db5e28b63baa65850d3",
+        "rev": "b50e21dc94e319f5b1e7a1dfa12ecdaa51aedfab",
         "type": "github"
       },
       "original": {
-        "owner": "BirdeeHub",
+        "owner": "saharshbhansali",
         "repo": "nixCats-nvim",
         "type": "github"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795187554,
-        "narHash": "sha256-5q5/viwCcXSA4S2cSaKdjdYrHhk64qFbjLhCMlJnyeM=",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "9996594bd38077de6a018ec17453ba3d99182787",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
